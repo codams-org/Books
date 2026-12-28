@@ -1,0 +1,23 @@
+name: Check links
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # hastie.su.domains works in browsers but times out from GitHub runners
+          args: --no-progress --timeout 15 --max-retries 2 --exclude hastie.su.domains --accept 200..=299,429 README.md CONTRIBUTING.md LICENSE.md
+          fail: true
