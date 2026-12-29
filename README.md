@@ -54,62 +54,64 @@ Each entry says who the book is for, why it is worth your time, and where to sta
 
 > For education only. Nothing here is financial advice, and trading can lose you money.
 
-Titles without a link are recommendations whose files are not hosted in this repository.
-
 ### Quant and algorithmic
 
 | Book | Level | Why read it | Start with |
 | --- | --- | --- | --- |
 | [Trading and Exchanges](./Trading/Quant-and-Algorithmic/trading-and-exchanges-larry-harris.pdf), Larry Harris | 🟡 | Explains how markets work and who is on the other side of your trade. | Ch. 4–6 (orders, market structure), 14 (spreads), 21 (transaction costs) |
-| Successful Algorithmic Trading, Michael Halls-Moore (QuantStart) | 🟡 | Builds a Python backtesting and execution engine step by step. | Ch. 3 (backtesting), 13 (risk), 14 (event-driven engine) |
-| Algorithmic Trading: Winning Strategies and Their Rationale, Ernie Chan | 🟡 | Explains why a strategy should work, not only its rules. | Ch. 1 (backtesting), 2 (mean reversion), 8 (risk) |
+| [Successful Algorithmic Trading](./Trading/Quant-and-Algorithmic/successful-algorithmic-trading-quantstart.pdf), Michael Halls-Moore (QuantStart) | 🟡 | Builds a Python backtesting and execution engine step by step. | Ch. 3 (backtesting), 13 (risk), 14 (event-driven engine) |
+| [Algorithmic Trading: Winning Strategies and Their Rationale](./Trading/Quant-and-Algorithmic/algorithmic-trading-winning-strategies-ernie-chan.pdf), Ernie Chan | 🟡 | Explains why a strategy should work, not only its rules. | Ch. 1 (backtesting), 2 (mean reversion), 8 (risk) |
 | [Algorithmic Trading with Interactive Brokers](./Trading/Quant-and-Algorithmic/algorithmic-trading-with-interactive-brokers-matthew-scarpino.pdf), Matthew Scarpino | 🟡 | Practical guide to the TWS API in Python and C++. | Ch. 6–8 (API classes, orders, market data) |
-| Applied Quantitative Methods for Trading and Investment, Dunis, Laws, Naïm (eds.) | 🔴 | Applied studies in cointegration, volatility and forecasting. Needs econometrics. | Ch. 2 (cointegration), 4 (currency volatility) |
-| Algorithmic Trading System: Architecture Design Document, Stuart Gordon Reid | 🟡 | A 45-page worked example of designing a trading system's architecture. | Read in full |
+| [Applied Quantitative Methods for Trading and Investment](./Trading/Quant-and-Algorithmic/applied-quantitative-methods-dunis-laws-naim.pdf), Dunis, Laws, Naïm (eds.) | 🔴 | Applied studies in cointegration, volatility and forecasting. Needs econometrics. | Ch. 2 (cointegration), 4 (currency volatility) |
+| [Algorithmic Trading System: Architecture Design Document](./Trading/Quant-and-Algorithmic/algorithmic-trading-system-architecture-stuart-reid.pdf), Stuart Gordon Reid | 🟡 | A 45-page worked example of designing a trading system's architecture. | Read in full |
+| [How to Design a Trading System](./Trading/Quant-and-Algorithmic/how-to-design-a-trading-system-prodigaltrader.jpg), ProdigalTrader | 🟢 | One-page checklist (image) from trading style and entry rules to backtesting and journaling. | Read in full |
 
 ### Technical analysis
 
 | Book | Level | Why read it | Start with |
 | --- | --- | --- | --- |
-| Technical Analysis: The Complete Resource, 2nd ed., Kirkpatrick and Dahlquist | 🟡 | Broad reference that also covers the case against technical analysis. A 3rd edition came out in 2015. | Ch. 4 (the controversy), 12–14 (trends, stops, moving averages) |
-| Trading Price Action Trends, Al Brooks | 🔴 | Dense bar-by-bar chart reading. Learn chart basics first. | Part I (price action), ch. 19 (trend strength) |
-| Trading Price Action Trading Ranges, Al Brooks | 🔴 | Companion to *Trends*, covering breakouts, support and resistance. | Part I (breakouts) |
-| Trade Like a Pro, Noble DraKoln | 🟡 | Combines futures, options and spot positions to manage risk. | Ch. 2 (markets and margin), 3 (trading essentials) |
-| Fibonacci Ratios with Pattern Recognition, Larry Pesavento | 🟡 | Introduces ratio-based patterns. Evidence for them is weak, so backtest before relying on them. | Skim for the patterns |
+| [Technical Analysis: The Complete Resource, 2nd ed.](./Trading/Technical-Analysis/technical-analysis-complete-resource-2nd-edition-kirkpatrick-dahlquist.pdf), Kirkpatrick and Dahlquist | 🟡 | Broad reference that also covers the case against technical analysis. A 3rd edition came out in 2015. | Ch. 4 (the controversy), 12–14 (trends, stops, moving averages) |
+| [Trading Price Action Trends](./Trading/Technical-Analysis/trading-price-action-trends-al-brooks.pdf), Al Brooks | 🔴 | Dense bar-by-bar chart reading. Learn chart basics first. | Part I (price action), ch. 19 (trend strength) |
+| [Trading Price Action Trading Ranges](./Trading/Technical-Analysis/trading-price-action-trading-ranges-al-brooks.pdf), Al Brooks | 🔴 | Companion to *Trends*, covering breakouts, support and resistance. | Part I (breakouts) |
+| [Trade Like a Pro](./Trading/Technical-Analysis/trade-like-a-pro.pdf), Noble DraKoln | 🟡 | Combines futures, options and spot positions to manage risk. | Ch. 2 (markets and margin), 3 (trading essentials) |
+| [Fibonacci Ratios with Pattern Recognition](./Trading/Technical-Analysis/fibonacci-ratios-with-pattern-recognition-larry-pesavento.pdf), Larry Pesavento | 🟡 | Introduces ratio-based patterns. Evidence for them is weak, so backtest before relying on them. | Skim for the patterns |
+| [Multi Time Frame Analysis](./Trading/Technical-Analysis/multi-time-frame-analysis-prodigaltrader.pdf), ProdigalTrader | 🟡 | Four-page note on picking position trades whose indicators agree on monthly, weekly and daily charts. | Read in full |
 
 ### Options
 
 | Book | Level | Why read it | Start with |
 | --- | --- | --- | --- |
-| The Bible of Options Strategies, 2nd ed., Guy Cohen | 🟢 | Look-up reference for each strategy. Prefer this edition to the first. | Ch. 1 (basic strategies), 3 (vertical spreads) |
-| The Option Trader Handbook, Jabbour and Budwick | 🟡 | Focuses on adjusting a trade after it moves against you. | Ch. 1 (risk management), 6 (spreads) |
+| [The Bible of Options Strategies, 1st ed.](./Trading/Options/bible-of-options-strategies-1st-edition-guy-cohen.pdf), Guy Cohen | 🟢 | Look-up reference for each strategy. A 2nd edition came out in 2015. | Ch. 1 (basic strategies), 3 (vertical spreads) |
+| [The Option Trader Handbook](./Trading/Options/option-trader-handbook-jabbour-budwick.pdf), Jabbour and Budwick | 🟡 | Focuses on adjusting a trade after it moves against you. | Ch. 1 (risk management), 6 (spreads) |
 
 ### Investing
 
 | Book | Level | Why read it | Start with |
 | --- | --- | --- | --- |
-| [Varsity: Fundamental Analysis](https://zerodha.com/varsity/), Zerodha | 🟢 | Free, plain-language guide to reading Indian company accounts. | From chapter 1 |
-| The Intelligent Investor, Benjamin Graham | 🟢 | The classic on margin of safety and temperament. A 3rd edition with new Jason Zweig commentary came out in 2024. | Ch. 8 (market fluctuations), 20 (margin of safety) |
-| Value Investing and Behavioral Finance, Parag Parikh | 🟢 | Investor psychology with Indian market examples. | Ch. 2–4 (biases, contrarian investing), 11 (bubbles) |
-| Share Market ke Success Mantra (Hindi), Saurabh Mukherjea | 🟢 | Lessons from Indian market professionals, in Hindi. | From the introduction |
+| [Varsity: Fundamental Analysis](./Trading/Investing/zerodha-varsity-module-3-fundamental-analysis.pdf), Zerodha | 🟢 | Plain-language guide to reading Indian company accounts. Also [free online](https://zerodha.com/varsity/). | From chapter 1 |
+| [The Intelligent Investor](./Trading/Investing/intelligent-investor-benjamin-graham.pdf), Benjamin Graham | 🟢 | The classic on margin of safety and temperament. A 3rd edition with new Jason Zweig commentary came out in 2024. | Ch. 8 (market fluctuations), 20 (margin of safety) |
+| [Value Investing and Behavioral Finance](./Trading/Investing/value-investing-and-behavioral-finance-parag-parikh.pdf), Parag Parikh | 🟢 | Investor psychology with Indian market examples. | Ch. 2–4 (biases, contrarian investing), 11 (bubbles) |
+| [Share Market ke Success Mantra (Hindi)](./Trading/Investing/share-market-ke-success-mantra-hindi-saurabh-mukherjea.pdf), Saurabh Mukherjea | 🟢 | Lessons from Indian market professionals, in Hindi. | From the introduction |
+| [India: The Global Economy's New Powerhouse](./Trading/Investing/india-global-economy-powerhouse-moneycontrol.pdf), Moneycontrol | 🟢 | Short, optimistic overview of India's growth story. Useful as background, not as stock analysis. | Executive summary |
 
 ### Psychology
 
 | Book | Level | Why read it | Start with |
 | --- | --- | --- | --- |
-| Trading in the Zone, Mark Douglas | 🟢 | Makes the case for thinking in probabilities instead of predictions. | Ch. 7 (thinking in probabilities), 11 |
-| Mental Fitness for Traders, Norman Hallett | 🟢 | Short read on discipline for futures traders. | Read in full |
-| How I Think While Trading, Jyoti Bansal | 🟢 | Short account of one trader's thought process. | Read in full |
+| [Trading in the Zone](./Trading/Psychology/trading-in-the-zone-mark-douglas.pdf), Mark Douglas | 🟢 | Makes the case for thinking in probabilities instead of predictions. | Ch. 7 (thinking in probabilities), 11 |
+| [Mental Fitness for Traders](./Trading/Psychology/mental-fitness-for-traders-norman-hallett.pdf), Norman Hallett | 🟢 | Short read on discipline for futures traders. | Read in full |
+| [How I Think While Trading](./Trading/Psychology/how-i-think-while-trading-jyoti-bansal.pdf), Jyoti Bansal | 🟢 | Short account of one trader's thought process. | Read in full |
+| [The Psychology of Algorithmic Trading](./Trading/Psychology/psychology-of-algorithmic-trading-vinay-vasudeo.pdf), Vinay Vasudeo | 🟢 | Five-page article on the mindset for building, optimising and live trading a system. | Read in full |
 
 ### W. D. Gann
 
 Read these as market history. Gann's forecasting claims are not well supported by evidence.
 
 - [Truth of the Stock Tape](./Trading/Gann/truth-of-the-stock-tape-wd-gann.pdf) (1923)
-- Speculation: A Profitable Profession
-- The Basis of My Forecasting Method
-- Why Money Is Lost and How to Make Profits
-- The Magic Word (Bible study rather than trading)
+- [Speculation: A Profitable Profession](./Trading/Gann/speculation-a-profitable-profession-wd-gann.pdf)
+- [The Basis of My Forecasting Method](./Trading/Gann/basis-of-my-forecasting-method-wd-gann.pdf)
+- [Why Money Is Lost and How to Make Profits](./Trading/Gann/why-money-is-lost-wd-gann.pdf)
+- [The Magic Word](./Trading/Gann/magic-word-wd-gann.pdf) (Bible study rather than trading)
 
 ## Free resources
 
